@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.xlsx
+!GST_Invoices*.xlsx
+.pytest_cache/
+dist/
+*.egg-info/
